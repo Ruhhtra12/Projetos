@@ -68,6 +68,14 @@ Soldado *buscarPorPosicao(Lista *lista, int posicao) {
     for (int i = 0; i < posicao; i++) {
         atual = atual->proximo;
     }
+
+    // int i =0;
+    // while(i < posicao){
+    //     atual = atual->proximo;
+    //     i++
+    //}
+
+
     return atual;
 }
 
